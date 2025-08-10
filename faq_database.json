@@ -1,0 +1,105 @@
+{
+  "categories": [
+    "Admissions",
+    "Courses",
+    "Fees",
+    "Hostel",
+    "Events",
+    "Placements",
+    "Campus Life",
+    "Academic",
+    "Library",
+    "Transportation",
+    "General"
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Admissions",
+      "question": "What is the admission process for BTech at Chandigarh University?",
+      "answer": "Admission to BTech at Chandigarh University is based on JEE Main scores, CU-CET, or board merit. Students need to apply online, submit required documents, and complete the counseling process.",
+      "source": "https://www.cuchd.in/admissions",
+      "last_updated": "2025-08-09T14:36:36.371839"
+    },
+    {
+      "id": 2,
+      "category": "Fees",
+      "question": "What is the fee structure for BTech courses?",
+      "answer": "The BTech fee ranges from ₹1.6 lakhs to ₹2.4 lakhs per year depending on the specialization. Additional charges for hostel and mess are separate.",
+      "source": "https://www.cuchd.in/fees",
+      "last_updated": "2025-08-09T14:36:36.372598"
+    },
+    {
+      "id": 3,
+      "category": "Hostel",
+      "question": "What are the hostel facilities available?",
+      "answer": "CU provides separate hostels for boys and girls with AC/Non-AC rooms, Wi-Fi, mess facilities, gym, sports complex, and 24x7 security.",
+      "source": "https://www.cuchd.in/campus-life",
+      "last_updated": "2025-08-09T14:36:36.372985"
+    },
+    {
+      "id": 4,
+      "category": "Placements",
+      "question": "What is the placement record of Chandigarh University?",
+      "answer": "CU has a strong placement record with 90%+ placement rate. Top recruiters include Microsoft, Amazon, Google, TCS, Infosys, and many more with packages ranging from ₹4 LPA to ₹50+ LPA.",
+      "source": "https://www.cuchd.in/placements",
+      "last_updated": "2025-08-09T14:36:36.373368"
+    },
+    {
+      "id": 5,
+      "category": "Academic",
+      "question": "What is the examination pattern at CU?",
+      "answer": "CU follows continuous assessment with internal assessments (30%) and semester end exams (70%). There are typically 2 mid-term exams and 1 final exam per semester.",
+      "source": "https://www.cuchd.in/academic",
+      "last_updated": "2025-08-09T14:36:36.373832"
+    },
+    {
+      "id": 6,
+      "category": "Campus Life",
+      "question": "How is life at Chandigarh University North Campus?",
+      "answer": "Life at Chandigarh University North Campus offers a comprehensive educational experience with excellent facilities and opportunities:\n\n🏠 ACCOMMODATION: Separate hostels for boys and girls with AC/Non-AC rooms, Wi-Fi, mess facilities, gym, sports complex, and 24x7 security.\n\n📚 ACADEMICS: Continuous assessment system with internal assessments (30%) and semester end exams (70%). Quality education with 2 mid-term exams and 1 final exam per semester.\n\n💼 PLACEMENTS: Outstanding placement record with 90%+ placement rate. Top recruiters include Microsoft, Amazon, Google, TCS, Infosys with packages ranging from ₹4 LPA to ₹50+ LPA.\n\n🎯 CAMPUS FACILITIES: Modern infrastructure, sports complex, gym, library, Wi-Fi connectivity, and vibrant student community.\n\n💰 AFFORDABLE: Reasonable fee structure ranging from ₹1.6-2.4 lakhs per year for BTech programs.\n\nStudents enjoy a dynamic campus environment with excellent academic support, career opportunities, and comprehensive facilities for holistic development.",
+      "source": "Compiled from official CU information",
+      "last_updated": "2025-08-09T14:58:42.365631"
+    },
+    {
+      "id": 7,
+      "category": "Courses",
+      "question": "What courses and specializations are offered at Chandigarh University?",
+      "answer": "Chandigarh University offers a wide range of undergraduate, postgraduate, and doctoral programs across multiple disciplines:\n\n🎓 UNDERGRADUATE PROGRAMS (BTech/BE):\n\n📱 COMPUTER SCIENCE & ENGINEERING:\n• Computer Science & Engineering (CSE)\n• Computer Science & Engineering - AI & ML\n• Computer Science & Engineering - Data Science\n• Computer Science & Engineering - Cyber Security\n• Computer Science & Engineering - IoT\n• Information Technology\n• Software Engineering\n\n⚡ ENGINEERING SPECIALIZATIONS:\n• Mechanical Engineering\n• Civil Engineering\n• Electrical Engineering\n• Electronics & Communication Engineering\n• Aerospace Engineering\n• Automobile Engineering\n• Petroleum Engineering\n• Chemical Engineering\n\n💼 MANAGEMENT & BUSINESS:\n• Bachelor of Business Administration (BBA)\n• Bachelor of Commerce (B.Com)\n• Bachelor of Commerce - Honors\n• Bachelor of Economics - Honors\n\n🎨 DESIGN & CREATIVE ARTS:\n• Bachelor of Design (Fashion Design)\n• Bachelor of Design (Interior Design)\n• Bachelor of Fine Arts\n• Bachelor of Architecture\n\n⚖️ LAW & LEGAL STUDIES:\n• Bachelor of Laws (LLB)\n• Bachelor of Arts + Bachelor of Laws (BA LLB)\n• Bachelor of Business Administration + Bachelor of Laws (BBA LLB)\n\n🏥 MEDICAL & HEALTHCARE:\n• Bachelor of Medicine & Bachelor of Surgery (MBBS)\n• Bachelor of Dental Surgery (BDS)\n• Bachelor of Pharmacy (B.Pharm)\n• Bachelor of Physiotherapy (BPT)\n• Bachelor of Science - Nursing\n\n🎓 POSTGRADUATE PROGRAMS:\n• Master of Technology (MTech) - Various specializations\n• Master of Business Administration (MBA)\n• Master of Computer Applications (MCA)\n• Master of Science (MSc) - Various streams\n• Master of Arts (MA)\n• Master of Laws (LLM)\n\n🔬 DOCTORAL PROGRAMS:\n• PhD in Engineering & Technology\n• PhD in Management\n• PhD in Science\n• PhD in Arts & Humanities\n\n💡 EMERGING TECHNOLOGY SPECIALIZATIONS:\n• Artificial Intelligence & Machine Learning\n• Data Science & Analytics\n• Cyber Security & Ethical Hacking\n• Internet of Things (IoT)\n• Blockchain Technology\n• Cloud Computing\n• Robotics & Automation\n\n🌟 UNIQUE FEATURES:\n• Industry-integrated curriculum\n• International collaboration programs\n• Dual degree options\n• Research opportunities\n• Internship mandatory programs\n• Industry certifications included",
+      "source": "Official CU academic programs",
+      "last_updated": "2025-08-09T15:04:08.850916"
+    },
+    {
+      "id": 8,
+      "category": "Academic",
+      "question": "What is the academic calendar at Chandigarh University?",
+      "answer": "Chandigarh University follows a structured academic calendar with the following schedule:\n\n📅 ACADEMIC YEAR STRUCTURE:\n• Academic Year: July to June (Annual cycle)\n• Two Main Semesters: Odd (July-Dec) and Even (Jan-June)\n• Summer Semester: May-June (Optional for fast-track courses)\n\n🗓️ SEMESTER TIMELINE:\n\n📚 ODD SEMESTER (July - December):\n• Classes Begin: 1st week of July\n• Mid-Term Exams: September (2nd-3rd week)\n• End-Semester Exams: December (1st-2nd week)\n• Winter Break: December (3rd week) - January (1st week)\n\n📚 EVEN SEMESTER (January - June):\n• Classes Begin: 2nd week of January\n• Mid-Term Exams: March (2nd-3rd week)\n• End-Semester Exams: May (2nd-4th week)\n• Summer Break: June - July (1st week)\n\n🎯 EXAMINATION SCHEDULE:\n• Internal Assessments: Continuous throughout semester (30% weightage)\n• Mid-Term Exams: 2 per semester\n• End-Semester Exams: 1 comprehensive exam (70% weightage)\n• Re-examination: For failed subjects (usually 2 weeks after results)\n\n🏫 KEY ACADEMIC DATES:\n\n📝 ADMISSION RELATED:\n• Application Period: March - July\n• Entrance Exams (CU-CET): April - June\n• Counseling Rounds: June - July\n• Classes Commencement: July 1st week\n\n🎉 UNIVERSITY EVENTS:\n• Orientation Programs: July (1st week)\n• Cultural Fest: February - March\n• Technical Fest: March - April\n• Sports Meet: November - December\n• Convocation: Usually in April\n\n📋 IMPORTANT ACADEMIC ACTIVITIES:\n• Registration/Re-registration: Beginning of each semester\n• Course Selection: First week of semester\n• Add/Drop Period: First 2 weeks of semester\n• Project Presentation: Last month of semester\n• Internship Period: Summer semester or integrated\n\n🏛️ HOLIDAY CALENDAR:\n• National Holidays: As per Government of India\n• Regional Festivals: Diwali, Holi, etc.\n• Winter Break: 2-3 weeks in December-January\n• Summer Break: 4-6 weeks in June-July\n\n📞 ACADEMIC CALENDAR QUERIES:\nFor detailed academic calendar and important dates:\n• Website: www.cuchd.in/academic-calendar\n• Academic Office: +91-160-3096100\n• Student Portal: Access through official website",
+      "source": "Official CU Academic Office",
+      "last_updated": "2025-08-09T15:08:16.573730"
+    },
+    {
+      "id": 9,
+      "category": "Fees",
+      "question": "What scholarships are available at Chandigarh University?",
+      "answer": "Chandigarh University offers various scholarship programs to support deserving students:\n\n💰 MERIT-BASED SCHOLARSHIPS:\n\n🏆 ACADEMIC EXCELLENCE SCHOLARSHIPS:\n• CU Chancellor Scholarship: Up to 100% fee waiver for JEE Main rank holders\n• CU Vice-Chancellor Scholarship: Up to 75% fee waiver for top performers\n• CU Merit Scholarship: Up to 50% fee waiver based on 12th board results\n• CU Dean's List Scholarship: 25% fee waiver for consistent academic performance\n\n📊 ENTRANCE EXAM BASED:\n• JEE Main Scholarships: \n  - Rank 1-1000: 100% tuition fee waiver\n  - Rank 1001-5000: 75% tuition fee waiver\n  - Rank 5001-10000: 50% tuition fee waiver\n  - Rank 10001-25000: 25% tuition fee waiver\n\n• CU-CET Based Scholarships: Up to 50% fee waiver based on CU-CET scores\n• NEET Based Scholarships: For medical courses (up to 75% fee waiver)\n\n🏅 SPORTS SCHOLARSHIPS:\n\n🏃 ATHLETIC EXCELLENCE:\n• International Level Players: 100% fee waiver + stipend\n• National Level Players: 75% fee waiver\n• State Level Players: 50% fee waiver\n• District Level Players: 25% fee waiver\n\n🎯 SPECIFIC SPORTS CATEGORIES:\n• Cricket, Football, Basketball, Volleyball\n• Athletics, Swimming, Wrestling, Boxing\n• Chess, Badminton, Table Tennis\n• Hockey, Kabaddi, and other recognized sports\n\n🎭 CULTURAL & TALENT SCHOLARSHIPS:\n\n🎨 CREATIVE ARTS:\n• Music & Dance: Up to 50% fee waiver for exceptional performers\n• Fine Arts & Design: Portfolio-based scholarships\n• Drama & Theatre: Performance-based evaluation\n• Literature & Writing: Publication-based scholarships\n\n💼 NEED-BASED SCHOLARSHIPS:\n\n👨‍👩‍👧‍👦 SOCIO-ECONOMIC SUPPORT:\n• CU Care Scholarship: For economically disadvantaged students\n• Single Parent Support: Special consideration for single-parent families\n• Rural Development Scholarship: For students from rural backgrounds\n• First Generation Graduate: For first-generation college students\n\n🏛️ GOVERNMENT SCHOLARSHIPS:\n\n📋 CENTRAL GOVERNMENT SCHEMES:\n• SC/ST/OBC Scholarships: As per government guidelines\n• Minority Scholarships: For minority community students\n• EWS (Economically Weaker Section): Fee waiver support\n• State Government Scholarships: Various state-specific schemes\n\n🌟 SPECIAL SCHOLARSHIPS:\n\n👩‍🎓 DIVERSITY & INCLUSION:\n• Women Excellence Scholarship: Encouraging female participation in engineering\n• Differently Abled Scholarship: Support for students with disabilities  \n• International Student Scholarship: For foreign students\n• Alumni Referral Scholarship: For referrals by CU alumni\n\n🔬 RESEARCH SCHOLARSHIPS:\n• PhD Scholarships: Monthly stipend + fee waiver\n• Research Assistant Scholarships: For undergraduate research\n• Innovation Scholarship: For students with patents/innovations\n• Startup Scholarship: For student entrepreneurs\n\n📝 APPLICATION PROCESS:\n\n🗓️ TIMELINE:\n• Application Period: March - July (along with admission)\n• Merit List Publication: After entrance exam results\n• Scholarship Award: During admission counseling\n• Renewal: Annual based on academic performance\n\n📄 REQUIRED DOCUMENTS:\n• Academic transcripts and certificates\n• Entrance exam scorecards\n• Income certificates (for need-based)\n• Sports/cultural achievement certificates\n• Recommendation letters (where applicable)\n\n📞 SCHOLARSHIP INFORMATION:\n• Scholarship Cell: +91-160-3096100 (Ext: 1234)\n• Email: scholarships@cuchd.in\n• Website: www.cuchd.in/scholarships\n• Office: Student Affairs Department, CU Campus",
+      "source": "Official CU Scholarship Cell",
+      "last_updated": "2025-08-09T15:14:51.820706"
+    },
+    {
+      "id": 10,
+      "category": "General",
+      "question": "admission",
+      "answer": "This information is currently unavailable. Please contact Chandigarh University helpdesk at +91-160-3096100 or visit www.cuchd.in",
+      "source": "AI Generated",
+      "last_updated": "2025-08-09T18:04:15.219636"
+    },
+    {
+      "id": 11,
+      "category": "General",
+      "question": "your_question_here",
+      "answer": "This information is currently unavailable. Please contact Chandigarh University helpdesk at +91-160-3096100 or visit www.cuchd.in",
+      "source": "AI Generated",
+      "last_updated": "2025-08-09T18:16:50.824651"
+    }
+  ]
+}
